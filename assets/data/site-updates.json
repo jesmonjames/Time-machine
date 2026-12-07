@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-07",
+    "rank": 11,
+    "title": "Project // jSchools",
+    "detail": "Added jSchools to the Projects Laboratory — a free programming academy for ages 9–14 with nine courses, 72 lessons, quizzes, a browser Code Lab and locally stored progress. Live build: https://jschool-one.vercel.app/ · Source: https://github.com/jesmonjames/j-school-Programming-Learning-Basics-for-Kids",
+    "href": "https://jschool-one.vercel.app/"
+  },
+  {
     "date": "2026-11-22",
     "rank": 10,
     "title": "Project // J-Builder",
